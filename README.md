@@ -1,7 +1,9 @@
 # ADO 1 - Hospedagem de Banco de Dados
 
 **Projeto:** RateYourAlbums
+
 **Aluno:** Vinícius Sousa
+
 **Disciplina:** Aplicações Web em Camadas
 
 ---
